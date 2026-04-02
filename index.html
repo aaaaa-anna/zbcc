@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的个人网站</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #0f172a;
+      color: #fff;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #cbd5f5;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 12px;
+      margin-top: 20px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .project {
+      background: #334155;
+      padding: 15px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .project:hover {
+      background: #475569;
+    }
+
+    .footer {
+      margin-top: 40px;
+      text-align: center;
+      color: #64748b;
+    }
+
+    @media (max-width: 600px) {
+      .projects {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>你好，我是XXX 👋</h1>
+    <p>这是我的个人网站，我正在学习 vibe coding 🚀</p>
+
+    <div class="card">
+      <h2>关于我</h2>
+      <p>写一点你的介绍，比如你在做什么项目、兴趣是什么。</p>
+    </div>
+
+    <div class="card">
+      <h2>我的项目</h2>
+
+      <div class="projects">
+        <div class="project">
+          <h3>项目1</h3>
+          <p>简单描述你的项目</p>
+        </div>
+
+        <div class="project">
+          <h3>项目2</h3>
+          <p>简单描述你的项目</p>
+        </div>
+
+        <div class="project">
+          <h3>项目3</h3>
+          <p>简单描述你的项目</p>
+        </div>
+
+        <div class="project">
+          <h3>项目4</h3>
+          <p>简单描述你的项目</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="card">
+      <h2>联系我</h2>
+      <p>Email：your@email.com</p>
+    </div>
+
+    <div class="footer">
+      © 2026 我的个人网站
+    </div>
+
+  </div>
+
+</body>
+</html>
